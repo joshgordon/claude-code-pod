@@ -6,7 +6,7 @@
 #
 # Claude Code updates itself by default. Here it can't (read-only root
 # filesystem, DISABLE_UPDATES in the pod), so a new version means a new image.
-FROM docker.io/library/node:24-bookworm-slim
+FROM docker.io/library/node:26-bookworm-slim
 
 # Set by buildx/podman for the platform being built.
 ARG TARGETARCH
